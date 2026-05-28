@@ -37,8 +37,7 @@ const resumeData: ResumeData = {
   location: 'Stuttgart, Germany',
   phone: '+49 174 249 0244',
   email: 'umairbinqaisar@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/umair-qaisar',
-
+  linkedin: 'https://www.linkedin.com/in/umair-bin-qaisar',
   summary:
     'Senior Backend & Cloud Engineer with 8+ years of end-to-end experience building and shipping production microservices — from API design and event-driven architecture to Kubernetes deployment, GitOps pipelines, and full observability. Delivered a real-time EV charge monitoring platform on Azure/AKS that cut downtime by 30% and cloud costs by 25%. Previously scaled a fintech platform to 20M+ active users at Jazz Cash using Kafka, OpenShift, and IBM API Connect. Comfortable owning the full backend lifecycle across cloud-native, distributed, and high-traffic systems.',
 
